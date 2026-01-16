@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!-- =========================
+       METADATOS BÁSICOS
+       ========================= -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería Natural | Plantas</title>
+
+  <!-- =========================
+       HOJAS DE ESTILO (ARQUITECTURA POR CAPAS)
+       ========================= -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       CONTENEDOR GENERAL
+       ========================= -->
+  <div class="app">
+
+    <!-- =========================
+         MENÚ DE NAVEGACIÓN PRINCIPAL
+         ========================= -->
+    <aside class="nav">
+      <!-- Marca / logo -->
+      <div class="brand">
+        <div class="brand__logo">🌿</div>
+        <div class="brand__text">
+          <span class="brand__title">Plantas</span>
+          <span class="brand__subtitle">Galería Natural</span>
+        </div>
+      </div>
+
+      <!-- Enlaces de navegación -->
+      <nav class="menu">
+        <a class="menu__link" href="#inicio">Inicio</a>
+        <a class="menu__link" href="#galeria">Galería</a>
+        <a class="menu__link" href="#sobre">Sobre</a>
+        <a class="menu__link" href="#contacto">Contacto</a>
+      </nav>
+    </aside>
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+         ========================= -->
+    <main class="content">
+
+      <!-- HERO / INTRODUCCIÓN -->
+      <header id="inicio" class="hero">
+        <h1 class="hero__title">Galería de Plantas</h1>
+        <p class="hero__text">
+          Las plantas seleccionadas corresponden a especies de interior ampliamente utilizadas por su valor ornamental, 
+          adaptabilidad y bajo requerimiento de mantención. La selección incluye variedades resistentes y de fácil cuidado, 
+          junto con especies que aportan volumen, frescura y equilibrio visual, 
+          permitiendo representar distintos tipos de uso en espacios residenciales y de oficina.
+        </p>
+      </header>
+
+      <!-- =========================
+           GALERÍA
+           ========================= -->
+      <section id="galeria" class="section">
+        <h2>Galería</h2>
+        <p class="muted">
+          Las imágenes utilizan un efecto de blanco y negro que vuelve a color
+          al pasar el cursor.
+        </p>
+
+        <!-- Grilla de imágenes -->
+        <div class="gallery">
+
+          <!-- Card -->
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/monstera.jpg" alt="Planta Monstera" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Monstera</h3>
+              <p>Hojas grandes, luz indirecta y riego moderado.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/suculentas.jpg" alt="Suculentas" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Suculentas</h3>
+              <p>Bajo mantenimiento y riego espaciado.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/cactus.jpg" alt="Cactus" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Cactus</h3>
+              <p>Sol directo y riego muy controlado.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/helecho.jpg" alt="Helecho" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Helecho</h3>
+              <p>Prefiere humedad alta y luz suave.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/pothos.jpg" alt="Pothos" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Pothos</h3>
+              <p>Muy resistente y de crecimiento rápido.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/plants/palma-areca.jpg" alt="Palma Areca" class="card__img">
+            </div>
+            <div class="card__body">
+              <h3>Palma Areca</h3>
+              <p>Elegante para interiores, aporta frescura.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- =========================
+           SOBRE
+           ========================= -->
+      <section id="sobre" class="section">
+        <h2>Sobre</h2>
+        <p>
+          Proyecto ficticio inspirado en una galería real de plantas de interior.
+          El objetivo es demostrar el uso correcto de diseño responsive y animaciones CSS.
+        </p>
+      </section>
+
+      <!-- =========================
+           FOOTER / CONTACTO
+           ========================= -->
+      <footer id="contacto" class="footer">
+
+        <!-- Información de contacto -->
+        <div class="footer__col footer__col--main">
+          <h3 class="footer__title">Contacto</h3>
+          <p class="footer__text">
+            En <strong>Galería Natural</strong> brindamos orientación especializada
+            en plantas de interior para crear espacios equilibrados y funcionales.
+          </p>
+          <p class="footer__mail">contacto@galerianatural.cl</p>
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="footer__col footer__col--right">
+          <h3 class="footer__title">Redes</h3>
+          <nav class="footer__social">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+          </nav>
+          <p class="footer__copy">© 2026 Galería Natural</p>
+        </div>
+
+      </footer>
+
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+/* =========================
+   RESET Y VARIABLES
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Variables globales */
+:root {
+  --bg: #f6f8f6;
+  --text: #0f172a;
+  --muted: #475569;
+  --white: #ffffff;
+  --green-dark: #064e3b;
+  --radius: 20px;
+  --shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+/* Estilos base */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: var(--muted);
+}
